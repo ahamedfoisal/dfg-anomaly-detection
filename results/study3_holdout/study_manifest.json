@@ -1,0 +1,161 @@
+{
+  "study_version": "adaptation_controls_v2_heldout_real",
+  "implementation_sha256": "19e5652987c30161b48667b8c886fc28477ca27fd5f87252ee984cc49b15cdd5",
+  "datasets": [
+    "clearscope",
+    "streamspot",
+    "apascal",
+    "aid362",
+    "reuters_corn",
+    "monkeypox",
+    "covertype",
+    "kdd_probe",
+    "kdd_u2r",
+    "celeba_bald",
+    "ciciomt2024"
+  ],
+  "attackers": [
+    "candidate",
+    "gan",
+    "diffusion"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "conditions": {
+    "full": {
+      "adapt_attacker": true,
+      "adapt_defender": true,
+      "lambda_sim": 0.25
+    },
+    "frozen_generator": {
+      "adapt_attacker": false,
+      "adapt_defender": true,
+      "lambda_sim": 0.25
+    },
+    "frozen_weights": {
+      "adapt_attacker": true,
+      "adapt_defender": false,
+      "lambda_sim": 0.25
+    },
+    "frozen_both": {
+      "adapt_attacker": false,
+      "adapt_defender": false,
+      "lambda_sim": 0.25
+    },
+    "no_similarity": {
+      "adapt_attacker": true,
+      "adapt_defender": true,
+      "lambda_sim": 0.0
+    }
+  },
+  "common_settings": {
+    "T": 30,
+    "k": 9,
+    "batch_size": 512,
+    "n_attacks": 13,
+    "defender": "ensemble",
+    "compression": "mean",
+    "ae_epochs": 50,
+    "surrogate_epochs": 40,
+    "neural_pretrain_epochs": 200,
+    "neural_adapt_epochs": 40,
+    "lambda_real": 0.5,
+    "holdout_pos_frac": 0.5,
+    "eval_benign_frac": 0.2,
+    "eval_benign_cap": 5000,
+    "max_eval_pos": 500,
+    "paired_random_streams": true,
+    "record_adaptation_diagnostics": true,
+    "save_round_payloads": true,
+    "payload_compression": "gzip",
+    "if_n_jobs": 1
+  },
+  "dataset_settings": {
+    "clearscope": {
+      "label": "Clearscope",
+      "processes": "ProcessAll.csv",
+      "labels": "clearscope_main.csv",
+      "max_benign": null,
+      "family": "provenance"
+    },
+    "streamspot": {
+      "label": "StreamSpot",
+      "processes": "data_v2/streamspot_processes.csv",
+      "labels": "data_v2/streamspot_labels.csv",
+      "max_benign": null,
+      "family": "provenance"
+    },
+    "apascal": {
+      "label": "aPascal",
+      "processes": "databases_omrq/apascal_processes.csv",
+      "labels": "databases_omrq/apascal_labels.csv",
+      "max_benign": null,
+      "family": "categorical"
+    },
+    "aid362": {
+      "label": "AID362",
+      "processes": "databases_omrq/aid362_processes.csv",
+      "labels": "databases_omrq/aid362_labels.csv",
+      "max_benign": null,
+      "family": "categorical"
+    },
+    "reuters_corn": {
+      "label": "Reuters-corn",
+      "processes": "databases_omrq/reuters_corn_processes.csv",
+      "labels": "databases_omrq/reuters_corn_labels.csv",
+      "max_benign": null,
+      "family": "categorical"
+    },
+    "monkeypox": {
+      "label": "Monkeypox",
+      "processes": "monkeypox_processes.csv",
+      "labels": "monkeypox_labels.csv",
+      "max_benign": null,
+      "family": "categorical"
+    },
+    "covertype": {
+      "label": "Covertype",
+      "processes": "databases_omrq/covertype_processes.csv",
+      "labels": "databases_omrq/covertype_labels.csv",
+      "max_benign": 20000,
+      "family": "categorical"
+    },
+    "kdd_probe": {
+      "label": "KDD-probe",
+      "processes": "databases_omrq/kdd_probe_processes.csv",
+      "labels": "databases_omrq/kdd_probe_labels.csv",
+      "max_benign": 20000,
+      "family": "network"
+    },
+    "kdd_u2r": {
+      "label": "KDD-U2R",
+      "processes": "databases_omrq/kdd_u2r_processes.csv",
+      "labels": "databases_omrq/kdd_u2r_labels.csv",
+      "max_benign": 20000,
+      "family": "network"
+    },
+    "celeba_bald": {
+      "label": "CelebA-bald",
+      "processes": "databases_omrq/celeba_bald_processes.csv",
+      "labels": "databases_omrq/celeba_bald_labels.csv",
+      "max_benign": 20000,
+      "family": "categorical"
+    },
+    "ciciomt2024": {
+      "label": "CICIoMT2024",
+      "processes": "data_v2/ciciomt2024_processes.csv",
+      "labels": "data_v2/ciciomt2024_labels.csv",
+      "max_benign": 20000,
+      "family": "network"
+    }
+  },
+  "primary_window": "all 30 rounds",
+  "secondary_window": "last 10 rounds",
+  "primary_metric": "heldout feedback AUC at round T",
+  "jobs": 1
+}

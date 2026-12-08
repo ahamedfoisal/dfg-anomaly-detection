@@ -1,0 +1,12 @@
+dataset,label,family,rows,features,positives,positive_pct,benign_rows_used,unique_positive_vectors,positive_rows_sharing_benign_vector,duplicate_feature_rows,benign_median_active,positive_median_active,positive_min_active,positive_max_active,target_density_rho,benign_share_at_least_rho_pct
+clearscope,Clearscope,provenance,12106,295,13,0.10738476788369404,12093,11,0,11760,10.0,20.0,7,89,28,2.2492350946828745
+streamspot,StreamSpot,provenance,600,193,100,16.666666666666664,500,10,0,105,63.0,95.0,88,97,95,8.6
+ciciomt2024,CICIoMT2024,network,55000,80,5000,9.090909090909092,20000,668,623,41162,24.0,24.0,24,24,24,100.0
+apascal,aPascal,categorical,12695,64,176,1.3863725876329263,12519,113,53,9163,7.0,6.0,0,9,5,76.18819394520328
+aid362,AID362,categorical,4279,117,60,1.4021967749474178,4219,51,32,2130,8.0,9.0,2,19,10,41.360511969661054
+reuters_corn,Reuters-corn,categorical,12897,100,237,1.8376366596882996,12660,212,1,11971,0.0,8.0,1,32,9,0.5608214849921012
+monkeypox,Monkeypox,categorical,25000,11,15909,63.636,9091,1021,15867,23976,4.0,5.0,1,9,5,43.570564294357055
+covertype,Covertype,categorical,581012,44,2747,0.4727957426008413,20000,11,2747,580937,2.0,2.0,2,2,2,100.0
+kdd_probe,KDD-probe,network,64759,82,4166,6.433082660325205,20000,74,1462,64648,4.0,3.0,3,4,3,100.0
+kdd_u2r,KDD-U2R,network,60821,82,228,0.3748705216948094,20000,7,95,60767,4.0,3.0,3,5,3,100.0
+celeba_bald,CelebA-bald,categorical,202599,39,4547,2.244334868385333,20000,3597,1838,88616,9.0,8.0,1,18,8,67.74533960777977

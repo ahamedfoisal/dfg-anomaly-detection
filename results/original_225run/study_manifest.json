@@ -1,0 +1,70 @@
+{
+  "study_version": "adaptation_controls_v1",
+  "implementation_sha256": "8f776c6a800ae5a846160032170be8f426fe49ceb655c5c82fa4bc741f679b3f",
+  "datasets": [
+    "clearscope",
+    "apascal",
+    "aid362"
+  ],
+  "attackers": [
+    "candidate",
+    "gan",
+    "diffusion"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "conditions": {
+    "full": {
+      "adapt_attacker": true,
+      "adapt_defender": true,
+      "lambda_sim": 0.25
+    },
+    "frozen_generator": {
+      "adapt_attacker": false,
+      "adapt_defender": true,
+      "lambda_sim": 0.25
+    },
+    "frozen_weights": {
+      "adapt_attacker": true,
+      "adapt_defender": false,
+      "lambda_sim": 0.25
+    },
+    "frozen_both": {
+      "adapt_attacker": false,
+      "adapt_defender": false,
+      "lambda_sim": 0.25
+    },
+    "no_similarity": {
+      "adapt_attacker": true,
+      "adapt_defender": true,
+      "lambda_sim": 0.0
+    }
+  },
+  "common_settings": {
+    "T": 30,
+    "k": 9,
+    "batch_size": 512,
+    "n_attacks": 13,
+    "defender": "ensemble",
+    "compression": "mean",
+    "ae_epochs": 50,
+    "surrogate_epochs": 40,
+    "neural_pretrain_epochs": 200,
+    "neural_adapt_epochs": 40,
+    "lambda_real": 0.5,
+    "paired_random_streams": true,
+    "record_adaptation_diagnostics": true,
+    "save_round_payloads": true,
+    "payload_compression": "gzip",
+    "if_n_jobs": 1
+  },
+  "primary_window": "all 30 rounds",
+  "secondary_window": "last 10 rounds",
+  "primary_metric": "inspection_recall_at_k",
+  "jobs": 3
+}

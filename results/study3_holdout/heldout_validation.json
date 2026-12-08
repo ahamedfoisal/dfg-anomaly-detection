@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "runs": 825,
+  "checks": [
+    "completed-run provenance/config",
+    "identical held-out split across conditions of a seed",
+    "matched benign backgrounds across conditions"
+  ]
+}

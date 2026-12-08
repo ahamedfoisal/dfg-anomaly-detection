@@ -1,0 +1,18 @@
+\begin{table*}[t]\centering\caption{The eleven datasets. ``Pos.\ = benign'' counts positive rows whose full feature vector also occurs among benign rows (no feature-based detector can separate them); ``Dup.\ rows'' counts rows whose vector appears more than once. ``Benign used'' is the benign pool after the seeded 20{,}000-row cap for large tables. Generated rows are binarized to the target density $\rho$ (rounded mean active count of the real positives); the last column is the share of benign rows with at least $\rho$ active features. On CICIoMT2024, KDD-probe, KDD-U2R and Covertype every benign row has at least $\rho$ active features, so the last column carries no information there.}\label{tab:datasets}
+\footnotesize\setlength{\tabcolsep}{3.4pt}\begin{tabular}{lrrrrrrrcrr}\toprule
+Dataset & Rows & Feat. & \shortstack{Positives\\(\%)} & \shortstack{Unique\\pos.\ vec.} & \shortstack{Pos.\ =\\benign} & \shortstack{Dup.\\rows} & \shortstack{Benign\\used} & \shortstack{Median active, benign / pos.\\(pos.\ range)} & $\rho$ & \shortstack{Benign\\$\geq\rho$ (\%)} \\\midrule
+\multicolumn{11}{l}{\emph{Provenance}} \\
+Clearscope & 12,106 & 295 & 13 (0.11) & 11 & 0 & 11,760 & 12,093 & 10 / 20 (7--89) & 28 & 2.2 \\
+StreamSpot & 600 & 193 & 100 (16.67) & 10 & 0 & 105 & 500 & 63 / 95 (88--97) & 95 & 8.6 \\
+\multicolumn{11}{l}{\emph{Network}} \\
+CICIoMT2024 & 55,000 & 80 & 5,000 (9.09) & 668 & 623 & 41,162 & 20,000 & 24 / 24 (24--24) & 24 & 100.0 \\
+KDD-probe & 64,759 & 82 & 4,166 (6.43) & 74 & 1,462 & 64,648 & 20,000 & 4 / 3 (3--4) & 3 & 100.0 \\
+KDD-U2R & 60,821 & 82 & 228 (0.37) & 7 & 95 & 60,767 & 20,000 & 4 / 3 (3--5) & 3 & 100.0 \\
+\multicolumn{11}{l}{\emph{Tabular}} \\
+aPascal & 12,695 & 64 & 176 (1.39) & 113 & 53 & 9,163 & 12,519 & 7 / 6 (0--9) & 5 & 76.2 \\
+AID362 & 4,279 & 117 & 60 (1.40) & 51 & 32 & 2,130 & 4,219 & 8 / 9 (2--19) & 10 & 41.4 \\
+Reuters-corn & 12,897 & 100 & 237 (1.84) & 212 & 1 & 11,971 & 12,660 & 0 / 8 (1--32) & 9 & 0.6 \\
+Monkeypox & 25,000 & 11 & 15,909 (63.64) & 1,021 & 15,867 & 23,976 & 9,091 & 4 / 5 (1--9) & 5 & 43.6 \\
+Covertype & 581,012 & 44 & 2,747 (0.47) & 11 & 2,747 & 580,937 & 20,000 & 2 / 2 (2--2) & 2 & 100.0 \\
+CelebA-bald & 202,599 & 39 & 4,547 (2.24) & 3,597 & 1,838 & 88,616 & 20,000 & 9 / 8 (1--18) & 8 & 67.7 \\
+\bottomrule\end{tabular}\end{table*}

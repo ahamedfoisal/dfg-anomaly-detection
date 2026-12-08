@@ -1,0 +1,13 @@
+{
+  "clearscope": {"label": "Clearscope", "processes": "data/processed/clearscope_processes.csv", "labels": "data/processed/clearscope_labels.csv", "max_benign": null, "family": "provenance"},
+  "streamspot": {"label": "StreamSpot", "processes": "data/processed/streamspot_processes.csv", "labels": "data/processed/streamspot_labels.csv", "max_benign": null, "family": "provenance"},
+  "ciciomt2024": {"label": "CICIoMT2024", "processes": "data/processed/ciciomt2024_processes.csv", "labels": "data/processed/ciciomt2024_labels.csv", "max_benign": 20000, "family": "network"},
+  "apascal": {"label": "aPascal", "processes": "data/processed/apascal_processes.csv", "labels": "data/processed/apascal_labels.csv", "max_benign": null, "family": "categorical"},
+  "aid362": {"label": "AID362", "processes": "data/processed/aid362_processes.csv", "labels": "data/processed/aid362_labels.csv", "max_benign": null, "family": "categorical"},
+  "reuters_corn": {"label": "Reuters-corn", "processes": "data/processed/reuters_corn_processes.csv", "labels": "data/processed/reuters_corn_labels.csv", "max_benign": null, "family": "categorical"},
+  "monkeypox": {"label": "Monkeypox", "processes": "data/processed/monkeypox_processes.csv", "labels": "data/processed/monkeypox_labels.csv", "max_benign": null, "family": "categorical"},
+  "covertype": {"label": "Covertype", "processes": "data/processed/covertype_processes.csv", "labels": "data/processed/covertype_labels.csv", "max_benign": 20000, "family": "categorical"},
+  "kdd_probe": {"label": "KDD-probe", "processes": "data/processed/kdd_probe_processes.csv", "labels": "data/processed/kdd_probe_labels.csv", "max_benign": 20000, "family": "network"},
+  "kdd_u2r": {"label": "KDD-U2R", "processes": "data/processed/kdd_u2r_processes.csv", "labels": "data/processed/kdd_u2r_labels.csv", "max_benign": 20000, "family": "network"},
+  "celeba_bald": {"label": "CelebA-bald", "processes": "data/processed/celeba_bald_processes.csv", "labels": "data/processed/celeba_bald_labels.csv", "max_benign": 20000, "family": "categorical"}
+}

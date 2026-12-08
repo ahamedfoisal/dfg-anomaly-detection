@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.cache/
+logs/
+outputs/
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+*.tar
+*.tar.gz
+.ipynb_checkpoints/

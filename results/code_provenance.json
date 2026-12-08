@@ -1,0 +1,21 @@
+{
+  "note": "SHA-256 of each file as it ran (flat layout). src/ files in this repository are byte-identical; runner scripts differ only in import paths and file locations.",
+  "files": {
+    "omrq_loop.py": "9b187b6526c4d9093e2c2850e270f851c9989274c5ad6b0fb5b4ec3f90ecf7a5",
+    "omrq_evaluation.py": "573f6f2982f39effd541e88ef14b0c68ec2b07cc793b0222e702906b8a18242c",
+    "ae_helper.py": "f5eb5ab51107d9abed5a4a79fb2e04cb11f280ba4435d2c64c94b8213d23ee7a",
+    "gae_helper.py": "aa7afed686ac05b02d825acbec721a1e9c83798b8267dab66e360fc235f12a01",
+    "holdout_loop.py": "60068818bd91fe6764763682d6d18e08275104f7f64e44ce05bd3f41bed0e2d6",
+    "run_controls_v2.py": "bb0cd95e8ff448d6aebe69effc3b6eecd72d8be8f0e9b5c4d5220d79fd79b632",
+    "run_extensions_v2.py": "d03111bde7926c6101a836c66fdee3a20358a9e2ada35c0d11c542776c04a92f",
+    "run_holdout_v2.py": "73d0d5cb689c7e4eb93a684596929b5e4122c259574d160188f26769bf1a2fc2",
+    "run_adaptation_controls.py": "0da233155a51e4969549fd40ec5df7f67b0f1a63f2b0abec3e9b6072ec93b26a",
+    "datasets_v2.json": "40964c721a636b069e940d03b03b66bcd6f6ebdd682036505cb53f0caf3d0dff"
+  },
+  "study_implementation_sha256": {
+    "study1_main": "c765e877139e1f153fed8eeb430370715f800b6cc045e67ea0270bb49558fb72",
+    "study2_extensions": "37c6e99c5c84aa4261098e84e90763c9fdf49882f35a14dc4b4d0656e84720fa",
+    "study3_holdout": "19e5652987c30161b48667b8c886fc28477ca27fd5f87252ee984cc49b15cdd5",
+    "original_225run": "8f776c6a800ae5a846160032170be8f426fe49ceb655c5c82fa4bc741f679b3f"
+  }
+}

@@ -1,0 +1,41 @@
+\begin{table*}[p]\centering\caption{Joint, interaction, and similarity contrasts, all 33 settings (same conventions as Table~\ref{tab:primary}). Interaction is full $-$ frozen generator $-$ frozen weights $+$ both frozen.}\label{tab:joint}
+\scriptsize\setlength{\tabcolsep}{2.6pt}\begin{tabular}{llcccc}\toprule
+Dataset & Generator & Both vs.\ frozen (recall) & Interaction (recall) & Similarity (nDCG$\times$100) & Similarity (recall) \\\midrule
+\multirow{3}{*}{Clearscope} & Candidate & +1.2$^{\uparrow}$ [+0.4, +1.9] & +1.1$^{\uparrow}$ [+0.4, +1.7] & +0.4$^{\uparrow}$ [+0.1, +0.6] & +0.1 [-0.1, +0.3] \\
+ & GAN-style & +11.6$^{\uparrow}$ [+9.6, +13.7] & -5.4$^{\downarrow}$ [-7.7, -3.1] & +3.3$^{\uparrow}$ [+1.9, +4.6] & +1.8$^{\uparrow}$ [+0.8, +2.8] \\
+ & Diffusion-style & +11.3$^{\uparrow}$ [+6.6, +16.0] & -7.0$^{\downarrow}$ [-10.6, -3.3] & +1.4$^{\uparrow}$ [+0.7, +2.0] & -0.6 [-1.4, +0.2] \\
+\multirow{3}{*}{StreamSpot} & Candidate & 0$^{\dagger}$ & 0$^{\dagger}$ & 0$^{\dagger}$ & 0$^{\dagger}$ \\
+ & GAN-style & -3.4$^{\downarrow}$ [-4.7, -2.2] & +2.7$^{\uparrow}$ [+1.2, +4.3] & +4.2$^{\uparrow}$ [+1.1, +7.2] & +3.0$^{\uparrow}$ [+0.1, +5.9] \\
+ & Diffusion-style & -4.1$^{\downarrow}$ [-6.2, -2.0] & +6.1$^{\uparrow}$ [+3.7, +8.5] & +2.5$^{\uparrow}$ [+1.1, +4.0] & +0.3 [-1.6, +2.2] \\
+\midrule
+\multirow{3}{*}{CICIoMT2024} & Candidate & -1.3$^{\downarrow}$ [-2.1, -0.6] & +30.4$^{\uparrow}$ [+27.5, +33.3] & +1.9$^{\uparrow}$ [+1.1, +2.7] & +0.8$^{\uparrow}$ [+0.2, +1.3] \\
+ & GAN-style & +56.9$^{\uparrow}$ [+52.1, +61.6] & +30.3$^{\uparrow}$ [+8.7, +51.9] & +11.3$^{\uparrow}$ [+4.8, +17.8] & +5.8 [-1.6, +13.2] \\
+ & Diffusion-style & +53.0$^{\uparrow}$ [+50.1, +55.8] & +37.2$^{\uparrow}$ [+28.0, +46.5] & +16.3$^{\uparrow}$ [+10.0, +22.7] & +7.6$^{\uparrow}$ [+3.3, +12.0] \\
+\multirow{3}{*}{KDD-probe} & Candidate & -2.5$^{\downarrow}$ [-3.2, -1.8] & +14.6$^{\uparrow}$ [+12.1, +17.1] & +1.1$^{\uparrow}$ [+0.1, +2.1] & +0.2 [-0.7, +1.1] \\
+ & GAN-style & -20.6$^{\downarrow}$ [-24.1, -17.2] & +33.9$^{\uparrow}$ [+28.8, +39.1] & -3.5 [-10.7, +3.8] & -4.1 [-10.7, +2.6] \\
+ & Diffusion-style & -23.6$^{\downarrow}$ [-33.6, -13.7] & +28.9$^{\uparrow}$ [+20.1, +37.6] & +16.6$^{\uparrow}$ [+1.6, +31.6] & +8.6 [-1.3, +18.4] \\
+\multirow{3}{*}{KDD-U2R} & Candidate & -4.8$^{\downarrow}$ [-6.2, -3.3] & +19.7$^{\uparrow}$ [+17.6, +21.8] & +1.3 [-0.6, +3.2] & +0.2 [-2.0, +2.3] \\
+ & GAN-style & -29.7$^{\downarrow}$ [-39.6, -19.9] & +23.9$^{\uparrow}$ [+12.5, +35.4] & -0.4 [-8.2, +7.3] & -2.5 [-10.0, +5.0] \\
+ & Diffusion-style & -9.4 [-19.9, +1.2] & +25.1$^{\uparrow}$ [+11.5, +38.7] & +19.1 [-4.1, +42.3] & +11.4 [-7.7, +30.6] \\
+\midrule
+\multirow{3}{*}{aPascal} & Candidate & +10.5$^{\uparrow}$ [+7.0, +14.0] & +22.1$^{\uparrow}$ [+19.4, +24.8] & +10.7$^{\uparrow}$ [+8.7, +12.8] & +6.8$^{\uparrow}$ [+4.5, +9.1] \\
+ & GAN-style & +55.3$^{\uparrow}$ [+47.2, +63.4] & +51.6$^{\uparrow}$ [+41.6, +61.6] & +9.0 [-0.8, +18.8] & +5.1 [-5.0, +15.1] \\
+ & Diffusion-style & +44.7$^{\uparrow}$ [+12.1, +77.3] & +40.2$^{\uparrow}$ [+8.0, +72.4] & +25.2 [-2.0, +52.4] & +15.3 [-2.3, +32.9] \\
+\multirow{3}{*}{AID362} & Candidate & -20.9$^{\downarrow}$ [-25.3, -16.4] & -5.0$^{\downarrow}$ [-9.7, -0.4] & +12.9$^{\uparrow}$ [+4.8, +20.9] & +1.4 [-1.9, +4.7] \\
+ & GAN-style & +0.1 [-0.2, +0.4] & +0.1 [-0.1, +0.2] & +0.4 [-0.7, +1.4] & +0.1 [-0.1, +0.2] \\
+ & Diffusion-style & +1.4 [-2.6, +5.4] & +1.1 [-2.0, +4.3] & +2.5 [-4.4, +9.4] & +0.6 [-1.0, +2.1] \\
+\multirow{3}{*}{Reuters-corn} & Candidate & -0.5$^{\downarrow}$ [-0.7, -0.2] & +0.5 [0.0, +0.9] & +0.4 [-0.1, +0.9] & +0.1 [-0.3, +0.5] \\
+ & GAN-style & +14.3$^{\uparrow}$ [+10.0, +18.7] & -5.0 [-15.7, +5.7] & +4.5$^{\uparrow}$ [+0.4, +8.6] & +1.1 [-1.3, +3.6] \\
+ & Diffusion-style & +7.7$^{\uparrow}$ [+4.9, +10.5] & -5.2$^{\downarrow}$ [-6.7, -3.8] & +2.6$^{\uparrow}$ [+0.1, +5.1] & +0.7 [-0.3, +1.7] \\
+\multirow{3}{*}{Monkeypox} & Candidate & -28.7$^{\downarrow}$ [-32.0, -25.3] & +0.5 [-0.4, +1.3] & +0.2 [-0.1, +0.4] & 0$^{\dagger}$ \\
+ & GAN-style & +0.1 [-0.1, +0.2] & -0.1 [-0.2, +0.1] & -0.9 [-3.3, +1.6] & -0.3 [-1.2, +0.5] \\
+ & Diffusion-style & -8.0$^{\downarrow}$ [-9.1, -6.9] & +0.4 [-0.2, +0.9] & +0.1 [-0.1, +0.2] & 0$^{\dagger}$ \\
+\multirow{3}{*}{Covertype} & Candidate & -34.9$^{\downarrow}$ [-42.0, -27.7] & +27.8$^{\uparrow}$ [+21.1, +34.6] & +21.5$^{\uparrow}$ [+9.8, +33.2] & +10.9$^{\uparrow}$ [+4.7, +17.2] \\
+ & GAN-style & +15.4 [-5.8, +36.6] & +15.7 [-1.6, +33.0] & +27.3$^{\uparrow}$ [+3.4, +51.3] & +13.8 [-0.4, +28.0] \\
+ & Diffusion-style & -10.1 [-29.5, +9.3] & +3.8 [-16.8, +24.5] & +14.7 [-24.5, +53.9] & +7.0 [-15.3, +29.2] \\
+\multirow{3}{*}{CelebA-bald} & Candidate & -31.1$^{\downarrow}$ [-33.0, -29.2] & +3.9$^{\uparrow}$ [+1.7, +6.1] & +16.9$^{\uparrow}$ [+12.7, +21.1] & +6.5$^{\uparrow}$ [+4.0, +9.0] \\
+ & GAN-style & +1.5 [-0.2, +3.3] & +0.9 [-0.1, +1.9] & +2.4 [0.0, +4.8] & +0.6 [-0.1, +1.3] \\
+ & Diffusion-style & -3.0$^{\downarrow}$ [-4.8, -1.3] & -2.7$^{\downarrow}$ [-4.0, -1.4] & +1.6 [-2.0, +5.1] & +0.5 [-0.8, +1.7] \\
+\midrule
+\multicolumn{2}{l}{Intervals $>0$ / $<0$ / incl.\ 0} & 10 / 15 / 8 & 17 / 5 / 11 & 17 / 0 / 16 & 7 / 0 / 26 \\
+\bottomrule\end{tabular}\end{table*}

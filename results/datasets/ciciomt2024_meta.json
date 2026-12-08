@@ -1,0 +1,19 @@
+{
+  "benign_rows_available": 230339,
+  "positive_rows_available": 131402,
+  "benign_rows_kept": 50000,
+  "positive_rows_kept": 5000,
+  "positive_classes": [
+    "Recon-Port_Scan",
+    "Recon-OS_Scan",
+    "Recon-VulScan",
+    "Recon-Ping_Sweep"
+  ],
+  "binary_features": 80,
+  "bins": 4,
+  "seed": 0,
+  "dropped_columns": [
+    "IAT"
+  ],
+  "source_sha256": "d411bc88beef90061afc6e01218829ed04c6f80180ffa1ce6111ec85548f4908"
+}

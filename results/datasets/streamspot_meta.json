@@ -1,0 +1,13 @@
+{
+  "graphs": 600,
+  "attack_graphs": 100,
+  "triples": 82,
+  "binary_features": 193,
+  "scenario_of_graph": "graph_id // 100 -> {\"0\": \"youtube\", \"1\": \"gmail\", \"2\": \"vgame\", \"3\": \"drive_by_download_attack\", \"4\": \"download\", \"5\": \"cnn\"}",
+  "benign_edge_quartiles": [
+    92271.5,
+    121471.5,
+    270356.5
+  ],
+  "source_sha256": "1551d7eba96fdea4958b9c0b6c15c773983a5ebdf9f1ffe4430cbb7ea85d23cf"
+}

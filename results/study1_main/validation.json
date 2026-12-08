@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "runs": 825,
+  "rounds": 24750,
+  "payloads_checked": 24750,
+  "matched_seed_groups": 165,
+  "implementation_sha256": "c765e877139e1f153fed8eeb430370715f800b6cc045e67ea0270bb49558fb72",
+  "seed_replications": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "software": {
+    "python": "3.12.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "torch": "2.4.1",
+    "sklearn": "1.5.1",
+    "scipy": "1.13.1"
+  },
+  "checks": [
+    "configuration/data/code hashes",
+    "frozen generator parameters and buffers",
+    "frozen weights",
+    "matched initial samples and scores",
+    "matched benign backgrounds",
+    "identical frozen-generator draws across weight controls",
+    "inspection membership",
+    "saved scores and both metric stages",
+    "no-similarity stage equality"
+  ]
+}

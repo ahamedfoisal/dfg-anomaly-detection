@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Dynamic Feedback-Guided Anomaly Detection under Adaptive Threats (code and results)"
+type: software
+license: MIT
+authors:
+  - given-names: Ahamed
+    family-names: Foisal
+    affiliation: "New York University Abu Dhabi"
+  - given-names: Mohamad
+    family-names: Altrabulsi
+    affiliation: "New York University Abu Dhabi"
+  - given-names: Asif
+    family-names: Tauhid
+    affiliation: "New York University Abu Dhabi"
+  - given-names: Sidahmed
+    family-names: Benabderrahmane
+    affiliation: "New York University Abu Dhabi"
+  - given-names: Petko
+    family-names: Valtchev
+    affiliation: "Université du Québec à Montréal"
+  - given-names: Talal
+    family-names: Rahwan
+    affiliation: "New York University Abu Dhabi"
+preferred-citation:
+  type: article
+  title: "Dynamic Feedback-Guided Anomaly Detection under Adaptive Threats"
+  authors:
+    - given-names: Ahamed
+      family-names: Foisal
+    - given-names: Mohamad
+      family-names: Altrabulsi
+    - given-names: Asif
+      family-names: Tauhid
+    - given-names: Sidahmed
+      family-names: Benabderrahmane
+    - given-names: Petko
+      family-names: Valtchev
+    - given-names: Talal
+      family-names: Rahwan
+  year: 2026
+  month: 12
+  doi: "10.48550/arXiv.2612.11099"
+  url: "https://arxiv.org/abs/2612.11099"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.11099"

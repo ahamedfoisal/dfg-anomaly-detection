@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "extension_runs": 1155,
+  "reference": "adaptation_controls_v2",
+  "checks": [
+    "completed-run provenance and config",
+    "finite metrics",
+    "benign backgrounds identical to v2 full in every round",
+    "first generated batch identical to v2 full"
+  ]
+}

@@ -1,0 +1,39 @@
+\begin{table}[p]\centering\caption{Statistical unrealism proxy ($\times10^{3}$). Init.: both frozen; Adapt: frozen weights; Full: both updates. Last column: paired frozen-weights $-$ both-frozen contrast (effect of generator adaptation).}\label{tab:unrealism}
+\scriptsize\setlength{\tabcolsep}{2pt}\begin{tabular}{llrrrc}\toprule
+Data & Gen. & Init. & Adapt & Full & Adaptation effect \\\midrule
+\multirow{3}{*}{Clearscope} & Candidate & 21.0 & 17.1 & 17.0 & -3.94$^{\downarrow}$ [-4.20, -3.68] \\
+ & GAN-style & 14.8 & 23.7 & 22.0 & +8.98$^{\uparrow}$ [+6.16, +11.81] \\
+ & Diffusion-style & 15.0 & 42.2 & 41.2 & +27.25$^{\uparrow}$ [+21.77, +32.73] \\
+\multirow{3}{*}{StreamSpot} & Candidate & 88.4 & 37.2 & 37.2 & -51.17$^{\downarrow}$ [-52.73, -49.61] \\
+ & GAN-style & 5.7 & 132.9 & 130.1 & +127.16$^{\uparrow}$ [+118.29, +136.03] \\
+ & Diffusion-style & 1.5 & 192.1 & 175.1 & +190.64$^{\uparrow}$ [+172.28, +209.00] \\
+\midrule
+\multirow{3}{*}{CICIoMT2024} & Candidate & 44.6 & 34.7 & 34.4 & -9.89$^{\downarrow}$ [-11.65, -8.14] \\
+ & GAN-style & 18.0 & 73.5 & 62.2 & +55.49$^{\uparrow}$ [+46.55, +64.42] \\
+ & Diffusion-style & 6.8 & 83.2 & 80.2 & +76.36$^{\uparrow}$ [+65.20, +87.51] \\
+\multirow{3}{*}{KDD-probe} & Candidate & 11.2 & 11.1 & 7.1 & -0.15 [-0.77, +0.47] \\
+ & GAN-style & 9.1 & 19.2 & 15.4 & +10.07$^{\uparrow}$ [+9.28, +10.86] \\
+ & Diffusion-style & 2.2 & 23.5 & 18.4 & +21.26$^{\uparrow}$ [+20.15, +22.38] \\
+\multirow{3}{*}{KDD-U2R} & Candidate & 17.3 & 12.6 & 9.3 & -4.72$^{\downarrow}$ [-5.31, -4.13] \\
+ & GAN-style & 6.7 & 18.1 & 16.6 & +11.42$^{\uparrow}$ [+10.43, +12.41] \\
+ & Diffusion-style & 1.8 & 20.3 & 17.8 & +18.47$^{\uparrow}$ [+17.61, +19.32] \\
+\midrule
+\multirow{3}{*}{aPascal} & Candidate & 24.4 & 23.3 & 21.8 & -1.10 [-2.72, +0.51] \\
+ & GAN-style & 8.3 & 45.1 & 49.8 & +36.81$^{\uparrow}$ [+25.85, +47.76] \\
+ & Diffusion-style & 3.0 & 59.4 & 56.8 & +56.43$^{\uparrow}$ [+47.36, +65.50] \\
+\multirow{3}{*}{AID362} & Candidate & 12.5 & 6.8 & 7.1 & -5.63$^{\downarrow}$ [-6.22, -5.04] \\
+ & GAN-style & 26.7 & 16.3 & 16.2 & -10.44$^{\downarrow}$ [-11.69, -9.19] \\
+ & Diffusion-style & 7.8 & 17.4 & 17.5 & +9.59$^{\uparrow}$ [+8.50, +10.69] \\
+\multirow{3}{*}{Reuters-corn} & Candidate & 11.5 & 11.1 & 11.0 & -0.42 [-1.55, +0.70] \\
+ & GAN-style & 31.3 & 41.1 & 42.0 & +9.87$^{\uparrow}$ [+5.18, +14.56] \\
+ & Diffusion-style & 10.3 & 67.7 & 66.5 & +57.38$^{\uparrow}$ [+47.67, +67.08] \\
+\multirow{3}{*}{Monkeypox} & Candidate & 22.4 & 125.8 & 124.2 & +103.35$^{\uparrow}$ [+97.95, +108.74] \\
+ & GAN-style & 89.9 & 69.8 & 70.3 & -20.11$^{\downarrow}$ [-29.25, -10.97] \\
+ & Diffusion-style & 22.4 & 66.3 & 68.8 & +43.94$^{\uparrow}$ [+38.04, +49.85] \\
+\multirow{3}{*}{Covertype} & Candidate & 17.1 & 23.7 & 23.9 & +6.63$^{\uparrow}$ [+4.30, +8.95] \\
+ & GAN-style & 10.4 & 50.3 & 27.6 & +39.88$^{\uparrow}$ [+34.07, +45.69] \\
+ & Diffusion-style & 3.1 & 62.8 & 53.4 & +59.69$^{\uparrow}$ [+53.97, +65.42] \\
+\multirow{3}{*}{CelebA-bald} & Candidate & 25.9 & 31.1 & 25.2 & +5.11$^{\uparrow}$ [+3.64, +6.57] \\
+ & GAN-style & 58.3 & 62.0 & 56.0 & +3.60 [-7.49, +14.70] \\
+ & Diffusion-style & 9.2 & 76.3 & 74.1 & +67.11$^{\uparrow}$ [+52.24, +81.97] \\
+\bottomrule\end{tabular}\end{table}

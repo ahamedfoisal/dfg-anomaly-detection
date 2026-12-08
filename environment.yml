@@ -1,0 +1,17 @@
+# Pinned to the environment the paper's experiments ran in (CPU only).
+#   conda env create -f environment.yml && conda activate dfg
+name: dfg
+channels: [pytorch, conda-forge]
+dependencies:
+  - python=3.12.2
+  - numpy=1.26.4
+  - pandas=2.2.2
+  - scikit-learn=1.5.1
+  - scipy=1.13.1
+  - matplotlib=3.11.2
+  - pytorch=2.4.1
+  - cpuonly
+  - pip
+  - pip:
+      - torch-geometric==2.6.1
+      - tqdm==4.70.1
